@@ -224,7 +224,7 @@ public class Functions {
         if (u != null) System.out.println("Remaining: " + Math.round(u.calculateTargetCalories() - u.consumedCalories) + " kcal");
     }
 
-    // unfinished
+////////////////////////////////////// unfinished
     public void findCalorieRange() {
         System.out.print("Max calories: ");
         double maxCal = sc.nextDouble();

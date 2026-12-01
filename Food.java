@@ -64,6 +64,9 @@ public class Food {
     public void setPrice(double price) {
         this.price = price;
 }
+    public boolean isCustom() {
+        return isCustom;
+}
 
     @Override
     public String toString() {
