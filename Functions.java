@@ -1,11 +1,44 @@
 import java.util.ArrayList;
 import java.util.Scanner;
+import java.io.BufferedReader;
+import java.io.BufferedWriter;
+import java.io.FileReader;
+import java.io.FileWriter;
+import java.io.IOException;
 
 public class Functions {
     private ArrayList<User> users = new ArrayList<>();
     private ArrayList<Food> foods = new ArrayList<>();
     private double totalFoodPrices = 0.0;
     private Scanner sc = new Scanner(System.in);
+
+    // Constructor to load foods from CSV when the Functions object is created (newly added)
+    public Functions() {
+        loadFoodsFromCsv();
+    }
+
+    private void loadFoodsFromCsv() {
+        try (BufferedReader br = new BufferedReader(new FileReader("FoodList.csv"))) {
+            br.readLine(); // Skip the header
+            String line;
+
+            while ((line = br.readLine()) != null) {
+                String[] columns = line.split(",");
+
+                foods.add(new Food(
+                        columns[0],
+                        Double.parseDouble(columns[1]),
+                        Double.parseDouble(columns[2]),
+                        Double.parseDouble(columns[3]),
+                        Double.parseDouble(columns[4]),
+                        Double.parseDouble(columns[5]),
+                        Boolean.parseBoolean(columns[6])
+                ));
+            }
+        } catch (IOException e) {
+            System.out.println("Could not read FoodList.csv: " + e.getMessage());
+        }
+}
 
     private User currentUser() {
         if (users.isEmpty()) {
@@ -19,6 +52,23 @@ public class Functions {
         int choice = sc.nextInt();
         sc.nextLine();
         return users.get(choice - 1);
+    }
+
+    // View all foods in the list (newly added)
+    public void viewFoods() {
+        try (BufferedReader br = new BufferedReader(new FileReader("FoodList.csv"))) {
+            br.readLine(); // Skip the header line
+            String line;
+
+            while ((line = br.readLine()) != null) {
+                String[] columns = line.split(",");
+                System.out.println("Name: " + columns[0] + ", Calories: " + columns[1] 
+                                + ", Protein: " + columns[2] + ", Fat: " + columns[3] 
+                                + ", Carbs: " + columns[4] + ", Price: $" + columns[5]);
+            }
+        } catch (IOException e) {
+            System.out.println("Error reading FoodList.csv: " + e.getMessage());
+        }
     }
 
     public double feetToCM(double feet, double inches) {
@@ -83,9 +133,20 @@ public class Functions {
         if (u != null) System.out.println(u);
     }
 
+    // Add a new custom food to the list and save it to the CSV file (newly added)
     public void addCustomFood() {
         System.out.print("Food name: ");
         String name = sc.nextLine().trim();
+        if (name.isEmpty()) {
+            System.out.println("Food name cannot be empty.");
+            return;
+        } 
+        for (Food f : foods) {
+            if (f.getName().equalsIgnoreCase(name)) {
+                System.out.println("Food already exists.");
+                return;
+            }
+        }
         System.out.print("Calories: ");
         double cal = sc.nextDouble();
         System.out.print("Protein (g): ");
@@ -97,13 +158,47 @@ public class Functions {
         System.out.print("Price ($): ");
         double price = sc.nextDouble();
         sc.nextLine();
-        foods.add(new Food(name, cal, pro, fat, carbs, price, true));
+        if (cal <= 0 || pro <= 0 || fat <= 0 || carbs <= 0 || price <= 0) {
+            System.out.println("Invalid input. All values must be positive and above zero.");
+            return;
+        }else{
+            foods.add(new Food(name, cal, pro, fat, carbs, price, true));
+            saveFoodsToCsv(); // Save the new food to CSV
+        }
     }
 
-    // unfinished
-    public void deleteCustomFood() {
-        System.out.print("Enter food to delete: ");
-    }
+    public void changeFood() {
+        System.out.print("Please enter food name: ");
+        String name = sc.nextLine().trim();
+
+        for (Food f : foods) {
+            if (f.getName().equalsIgnoreCase(name)) {
+                System.out.print("New name: ");
+                f.setName(sc.nextLine().trim());
+
+                System.out.print("New calories: ");
+                f.setCalories(sc.nextDouble());
+
+                System.out.print("New protein (g): ");
+                f.setProteinGrams(sc.nextDouble());
+
+                System.out.print("New fat (g): ");
+                f.setFatGrams(sc.nextDouble());
+
+                System.out.print("New carbs (g): ");
+                f.setCarbGrams(sc.nextDouble());
+
+                System.out.print("New price ($): ");
+                f.setPrice(sc.nextDouble());
+                sc.nextLine(); // Consume the leftover newline
+                saveFoodsToCsv(); // Save changes to CSV
+
+                return;
+            }
+        }
+
+    System.out.println("Food not found.");
+}
 
     public void changeGoal() {
         User u = currentUser();
@@ -182,5 +277,23 @@ public class Functions {
     public void calculateTDEE() {
         User u = currentUser();
         if (u != null) System.out.println("TDEE: " + Math.round(u.computeTDEE()) + " kcal");
+    }
+
+    // Save the current list of foods to the CSV file (newly added)
+    private void saveFoodsToCsv() {
+        try (BufferedWriter bw = new BufferedWriter(new FileWriter("FoodList.csv"))) {
+            bw.write("Name,Calories,Protein,Fat,Carbs,Price,Custom\n");
+            for (Food f : foods) {
+                bw.write(f.getName() + "," 
+                        + f.getCalories() + "," 
+                        + f.getProteinGrams() + "," 
+                        + f.getFatGrams() + "," 
+                        + f.getCarbGrams() + "," 
+                        + f.getPrice() + "," +
+                        f.isCustom() + "\n");
+            }
+        } catch (IOException e) {
+            System.out.println("Error writing to FoodList.csv: " + e.getMessage());
+        }
     }
 }

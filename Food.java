@@ -17,6 +17,54 @@ public class Food {
         this.isCustom = isCustom;
     }
 
+    public String getName() {
+        return name;
+}
+
+    public void setName(String name) {
+        this.name = name;
+}
+
+    public double getCalories() {
+     return calories;
+}
+
+    public void setCalories(double calories) {
+        this.calories = calories;
+}
+
+    public double getProteinGrams() {
+        return proteinGrams;
+}
+
+    public void setProteinGrams(double proteinGrams) {
+        this.proteinGrams = proteinGrams;
+}
+
+    public double getFatGrams() {
+        return fatGrams;
+}
+
+    public void setFatGrams(double fatGrams) {
+        this.fatGrams = fatGrams;
+}
+
+    public double getCarbGrams() {
+        return carbGrams;
+}
+
+    public void setCarbGrams(double carbGrams) {
+        this.carbGrams = carbGrams;
+}
+
+    public double getPrice() {
+        return price;
+}
+
+    public void setPrice(double price) {
+        this.price = price;
+}
+
     @Override
     public String toString() {
         return name + " | " + Math.round(calories) + " kcal | P: " + proteinGrams
