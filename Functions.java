@@ -5,56 +5,56 @@ public class Functions {
         return 0.0;
     }
 
-    public void printOverview(){
+    public static void printOverview(){
         
     }
 
-    public void addProfile(){
+    public static void addProfile(){
 
     }
 
-    public void viewProfile(){
+    public static void viewProfile(){
 
     }
 
-    public void addCustomMeal(){
+    public static void addCustomMeal(){
 
     }
-    public void deleteCustomMeal(){
+    public static void deleteCustomMeal(){
 
     }
     
-    public void changeGoal(){
+    public static void changeGoal(){
 
     }
-    public void findCalorieRange(){
+    public static void findCalorieRange(){
 
     }
-    public void changeHeight(){
+    public static void changeHeight(){
 
     }
-    public void changeWeight(){
+    public static void changeWeight(){
 
     }
-    public void changeAge(){
+    public static void changeAge(){
 
     }
-    public void addBudget(){
+    public static void addBudget(){
 
     }
-    public void addPrice(){
+    public static void addPrice(){
 
     }
-    public void calculateProtein(){
+    public static void calculateProtein(){
 
     }
-    public void calculateBMR(){
+    public static void calculateBMR(){
 
     }
-    public void calculateTD(){
+    public static void calculateTD(){
 
     }
-    public void calculateExercise(){
+    public static void calculateExercise(){
 
     }
 }
