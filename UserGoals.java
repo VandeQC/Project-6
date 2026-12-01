@@ -1,9 +1,19 @@
-public class UserGoals extends User{
-    private String goal;
-    private int caloriesEaten;
-    private int proteinEaten;
-    private int carbsEaten;
-    private int fatsEaten;
+public class UserGoals extends User {
+    protected String goal;
+    protected double weeklyRateLbs;
 
-    
+    public UserGoals(String name, int age, String sex, double weightLbs, double heightInches,
+                     String activityLevel, String goal, double weeklyRateLbs) {
+        super(name, age, sex, weightLbs, heightInches, activityLevel);
+        this.goal = goal.toUpperCase();
+        this.weeklyRateLbs = weeklyRateLbs;
+    }
+
+    @Override
+    protected double calculateTargetCalories() {
+        double delta = (weeklyRateLbs * 3500.0) / 7.0;
+        if (goal.equals("LOSE")) return computeTDEE() - delta;
+        if (goal.equals("GAIN")) return computeTDEE() + delta;
+        return computeTDEE();
+    }
 }
