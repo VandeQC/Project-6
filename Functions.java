@@ -82,27 +82,55 @@ public class Functions {
     }
 
     public void addProfile() {
-        System.out.println("1. NewUser  2. UserGoals");
+        System.out.println("1. New User  2. New User + UserGoals");
         int type = sc.nextInt();
+        if (type != 1 && type != 2) {
+            System.out.println("Invalid choice. Please select 1 or 2.");
+            return;
+        }
         sc.nextLine();
         System.out.print("Name: ");
         String name = sc.nextLine().trim();
         System.out.print("Age: ");
         int age = sc.nextInt();
+        if (age <= 0) {
+            System.out.println("Invalid age. Age must be a positive integer.");
+            return;
+        }
         sc.nextLine();
         System.out.print("Sex (M/F): ");
         String sex = sc.nextLine().trim();
+        if (!sex.equalsIgnoreCase("M") && !sex.equalsIgnoreCase("F")) {
+            System.out.println("Invalid sex. Please enter 'M' or 'F'.");
+            return;
+        }
         System.out.print("Weight (lbs): ");
         double weight = sc.nextDouble();
+        if (weight <= 0) {
+            System.out.println("Invalid weight. Weight must be a positive number.");
+            return;
+        }
         System.out.print("enter your height: feet: ");
         double feet = sc.nextDouble();
+        if (feet <= 0) {
+            System.out.println("Invalid height. Feet must be a positive number.");
+            return;
+        }
         System.out.print("inches: ");
         double inches = sc.nextDouble();
+        if (inches < 0 || inches >= 12) {
+            System.out.println("Invalid inches. Please enter a value between 0 and 12.");
+            return;
+        }
         sc.nextLine();
         double heightIn = feet * 12 + inches;
         feetToCM(feet, inches);
         System.out.print("Exercise minutes per day: ");
         double mins = sc.nextDouble();
+        if (mins < 0) {
+            System.out.println("Invalid exercise minutes. Please enter a non-negative number.");
+            return;
+        }
         sc.nextLine();
 
         String activity = mins >= 90 ? "VERY_ACTIVE"
@@ -229,6 +257,8 @@ public class Functions {
         System.out.print("Max calories: ");
         double maxCal = sc.nextDouble();
        
+
+
     }
 
     public void changeWeight() {

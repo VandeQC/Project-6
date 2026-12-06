@@ -1,11 +1,11 @@
 public class Food {
-    protected String name;
-    protected double calories;
-    protected double proteinGrams;
-    protected double fatGrams;
-    protected double carbGrams;
-    protected double price;
-    protected boolean isCustom;
+    private String name;
+    private double calories;
+    private double proteinGrams;
+    private double fatGrams;
+    private double carbGrams;
+    private double price;
+    private boolean isCustom;
 
     public Food(String name, double calories, double proteinGrams, double fatGrams, double carbGrams, double price, boolean isCustom) {
         this.name = name;

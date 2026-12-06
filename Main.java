@@ -31,7 +31,7 @@ public class Main{
 
                 while (choiceP != 'Q'){
                 System.out.println("Enter 'n' to create a new profile.");
-                System.out.println("Enter 't' to make a guest calculation.");
+                //System.out.println("Enter 't' to make a guest calculation.");
                 System.out.println("Enter 'o' to view your profile overview.");
                 System.out.println("Enter 'v' to view your profile.");
                 System.out.println("Or enter 'q' to return to the Main Menu.");
@@ -45,19 +45,19 @@ public class Main{
 
                             continue;
                         }
-                        case 'T':{
-                            System.out.println("Making a guest calculation...\n");
-                            //Don't have a function for this...Not sure what to do here
-                            continue;
-                        }
+                        // case 'T':{
+                        //     System.out.println("Making a guest calculation...\n");
+                        //     //Don't have a function for this...Not sure what to do here
+                        //     continue;
+                        // }
                         case 'O':{
-                            System.out.println("Printing profile overview...\n");
+                            System.out.println("Printing profile overview(s)...\n");
                             fn.printOverview();
 
                             continue;
                         }
                         case 'V':{
-                            System.out.println("Viewing profile...\n");
+                            System.out.println("Viewing profile(s)...\n");
                             fn.viewProfile();
 
                             continue;
@@ -67,7 +67,7 @@ public class Main{
                             break;
                         }
                         default:{
-                            System.out.println("Invalid choice entered, Please try a valid choice.(N, T, O, V, Q)\n");
+                            System.out.println("Invalid choice entered, Please try a valid choice.(N, O, V, Q)\n");
                             continue;
                         }
                     }

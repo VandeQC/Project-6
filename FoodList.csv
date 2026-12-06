@@ -1,61 +1,62 @@
-name,calories,proteingrams,fatgrams,carbgrams,price,custom
-Chicken breast cooked,165,31,3.6,0,0.00,false
-Ground beef 90% lean cooked,230,28.5,12,0,0.00,false
-Turkey breast roasted,147,30,2.1,0,0.00,false
-Salmon cooked,206,22,12.4,0,0.00,false
-Tuna canned in water drained,116,25.5,0.8,0,0.00,false
-Egg hard boiled,155,12.6,10.6,1.1,0.00,false
-Whole milk,61,3.2,3.3,4.8,0.00,false
-Plain Greek yogurt nonfat,59,10.2,0.4,3.6,0.00,false
-Cheddar cheese,403,22.9,33.3,3.4,0.00,false
-White rice cooked,130,2.7,0.3,28.2,0.00,false
-Brown rice cooked,123,2.7,1,25.6,0.00,false
-Oats dry,389,16.9,6.9,66.3,0.00,false
-Whole wheat bread,247,13,3.4,41,0.00,false
-Pasta cooked,158,5.8,0.9,30.9,0.00,false
-Potato baked,93,2.5,0.1,21.2,0.00,false
-Broccoli raw,34,2.8,0.4,6.6,0.00,false
-Carrot raw,41,0.9,0.2,9.6,0.00,false
-Spinach raw,23,2.9,0.4,3.6,0.00,false
-Tomato raw,18,0.9,0.2,3.9,0.00,false
-Apple raw,52,0.3,0.2,13.8,0.00,false
-Banana raw,89,1.1,0.3,22.8,0.00,false
-Orange raw,47,0.9,0.1,11.8,0.00,false
-Strawberries raw,32,0.7,0.3,7.7,0.00,false
-Blueberries raw,57,0.7,0.3,14.5,0.00,false
-Black beans cooked,132,8.9,0.5,23.7,0.00,false
-Lentils cooked,116,9,0.4,20.1,0.00,false
-Chickpeas cooked,164,8.9,2.6,27.4,0.00,false
-Almonds,579,21.2,49.9,21.6,0.00,false
-Walnuts,654,15.2,65.2,13.7,0.00,false
-Olive oil,884,0,100,0,0.00,false
-Pork chop cooked,231,25.7,13.6,0,0.00,false
-Bacon cooked,541,37,42,1.4,0.00,false
-Sirloin steak cooked,206,29,9,0,0.00,false
-Shrimp cooked,99,24,0.3,0.2,0.00,false
-Tilapia cooked,128,26.2,2.7,0,0.00,false
-Cottage cheese,98,11.1,4.3,3.4,0.00,false
-Mozzarella cheese,280,28,17,3.1,0.00,false
-Peanut butter,588,25,50,20,0.00,false
-Sweet potato baked,90,2,0.2,20.7,0.00,false
-Avocado raw,160,2,14.7,8.5,0.00,false
-Green peas cooked,84,5.4,0.2,15.6,0.00,false
-Corn cooked,96,3.4,1.5,21,0.00,false
-Grapes raw,69,0.7,0.2,18.1,0.00,false
-Watermelon raw,30,0.6,0.2,7.6,0.00,false
-Flour tortilla,312,8.3,8.3,52,0.00,false
-McDonalds Big Mac,257,12,14,20,0.00,false
-McDonalds Cheeseburger,263,13,12,28,0.00,false
-McDonalds French Fries,323,4,15,43,0.00,false
-McDonalds Chicken McNuggets,296,15,20,16,0.00,false
-McDonalds McChicken,270,10,14,26,0.00,false
-Burger King Whopper,232,10,13,19,0.00,false
-Burger King Chicken Fries,280,14,17,18,0.00,false
-Wendys Daves Single,250,13,15,17,0.00,false
-Wendys Chicken Nuggets,290,15,19,16,0.00,false
-Taco Bell Crunchy Taco,226,11,12,18,0.00,false
-Taco Bell Bean Burrito,195,7,6,29,0.00,false
-Chick-fil-A Chicken Sandwich,245,16,10,23,0.00,false
-Chick-fil-A Waffle Fries,280,4,15,34,0.00,false
-Subway Turkey Sandwich,150,10,3,22,0.00,false
-Dominos Pepperoni Pizza,290,12,13,31,0.00,false
+Name,Calories,Protein,Fat,Carbs,Price,Custom
+Chicken breast cooked,165.0,31.0,3.6,0.0,0.0,false
+Ground beef 90% lean cooked,230.0,28.5,12.0,0.0,0.0,false
+Turkey breast roasted,147.0,30.0,2.1,0.0,0.0,false
+Salmon cooked,206.0,22.0,12.4,0.0,0.0,false
+Tuna canned in water drained,116.0,25.5,0.8,0.0,0.0,false
+Egg hard boiled,155.0,12.6,10.6,1.1,0.0,false
+Whole milk,61.0,3.2,3.3,4.8,0.0,false
+Plain Greek yogurt nonfat,59.0,10.2,0.4,3.6,0.0,false
+Cheddar cheese,403.0,22.9,33.3,3.4,0.0,false
+White rice cooked,130.0,2.7,0.3,28.2,0.0,false
+Brown rice cooked,123.0,2.7,1.0,25.6,0.0,false
+Oats dry,389.0,16.9,6.9,66.3,0.0,false
+Whole wheat bread,247.0,13.0,3.4,41.0,0.0,false
+Pasta cooked,158.0,5.8,0.9,30.9,0.0,false
+Potato baked,93.0,2.5,0.1,21.2,0.0,false
+Broccoli raw,34.0,2.8,0.4,6.6,0.0,false
+Carrot raw,41.0,0.9,0.2,9.6,0.0,false
+Spinach raw,23.0,2.9,0.4,3.6,0.0,false
+Tomato raw,18.0,0.9,0.2,3.9,0.0,false
+Apple raw,52.0,0.3,0.2,13.8,0.0,false
+Banana raw,89.0,1.1,0.3,22.8,0.0,false
+Orange raw,47.0,0.9,0.1,11.8,0.0,false
+Strawberries raw,32.0,0.7,0.3,7.7,0.0,false
+Blueberries raw,57.0,0.7,0.3,14.5,0.0,false
+Black beans cooked,132.0,8.9,0.5,23.7,0.0,false
+Lentils cooked,116.0,9.0,0.4,20.1,0.0,false
+Chickpeas cooked,164.0,8.9,2.6,27.4,0.0,false
+Almonds,579.0,21.2,49.9,21.6,0.0,false
+Walnuts,654.0,15.2,65.2,13.7,0.0,false
+Olive oil,884.0,0.0,100.0,0.0,0.0,false
+Pork chop cooked,231.0,25.7,13.6,0.0,0.0,false
+Bacon cooked,541.0,37.0,42.0,1.4,0.0,false
+Sirloin steak cooked,206.0,29.0,9.0,0.0,0.0,false
+Shrimp cooked,99.0,24.0,0.3,0.2,0.0,false
+Tilapia cooked,128.0,26.2,2.7,0.0,0.0,false
+Cottage cheese,98.0,11.1,4.3,3.4,0.0,false
+Mozzarella cheese,280.0,28.0,17.0,3.1,0.0,false
+Peanut butter,588.0,25.0,50.0,20.0,0.0,false
+Sweet potato baked,90.0,2.0,0.2,20.7,0.0,false
+Avocado raw,160.0,2.0,14.7,8.5,0.0,false
+Green peas cooked,84.0,5.4,0.2,15.6,0.0,false
+Corn cooked,96.0,3.4,1.5,21.0,0.0,false
+Grapes raw,69.0,0.7,0.2,18.1,0.0,false
+Watermelon raw,30.0,0.6,0.2,7.6,0.0,false
+Flour tortilla,312.0,8.3,8.3,52.0,0.0,false
+McDonalds Big Mac,257.0,12.0,14.0,20.0,0.0,false
+McDonalds Cheeseburger,263.0,13.0,12.0,28.0,0.0,false
+McDonalds French Fries,323.0,4.0,15.0,43.0,0.0,false
+McDonalds Chicken McNuggets,296.0,15.0,20.0,16.0,0.0,false
+McDonalds McChicken,270.0,10.0,14.0,26.0,0.0,false
+Burger King Whopper,232.0,10.0,13.0,19.0,0.0,false
+Burger King Chicken Fries,280.0,14.0,17.0,18.0,0.0,false
+Wendys Daves Single,250.0,13.0,15.0,17.0,0.0,false
+Wendys Chicken Nuggets,290.0,15.0,19.0,16.0,0.0,false
+Taco Bell Crunchy Taco,226.0,11.0,12.0,18.0,0.0,false
+Taco Bell Bean Burrito,195.0,7.0,6.0,29.0,0.0,false
+Chick-fil-A Chicken Sandwich,245.0,16.0,10.0,23.0,0.0,false
+Chick-fil-A Waffle Fries,280.0,4.0,15.0,34.0,0.0,false
+Subway Turkey Sandwich,150.0,10.0,3.0,22.0,0.0,false
+Dominos Pepperoni Pizza,290.0,12.0,13.0,31.0,0.0,false
+My mom's cooking,2000.0,22222.0,4.53535353E8,1.23213131E8,4.2343434E7,true
