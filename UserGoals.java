@@ -11,9 +11,9 @@ public class UserGoals extends User {
 
     @Override
     protected double calculateTargetCalories() {
-        double delta = (weeklyRateLbs * 3500.0) / 7.0;
-        if (goal.equals("LOSE")) return computeTDEE() - delta;
-        if (goal.equals("GAIN")) return computeTDEE() + delta;
+        double adjustment = (weeklyRateLbs * 3500.0) / 7.0;
+        if (goal.equals("LOSE")) return computeTDEE() - adjustment;
+        if (goal.equals("GAIN")) return computeTDEE() + adjustment;
         return computeTDEE();
     }
 }
