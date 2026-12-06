@@ -1,4 +1,4 @@
-public class User {
+public abstract class User {
     protected String name;
     protected int age;
     protected String sex;

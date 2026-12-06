@@ -80,7 +80,9 @@ public class Main{
                 char choiceF = ' ';
                 while (choiceF != 'Q'){
                 System.out.println("Enter 'a' to add a custom meal to your diet.");
-                System.out.println("Enter 'd' to edit a custom meal.");
+                System.out.println("Enter 'e' to edit a custom meal.");
+                System.out.println("Enter 'd' to delete a custom meal.");
+                System.out.println("Enter 'v' to view all food.");
                 System.out.println("Enter 'c' to search for food in a specific calorie range.");
                 System.out.println("Or enter 'q' to return to the Main Menu.");
              
@@ -93,25 +95,34 @@ public class Main{
                         continue;
                     }
 
-                    case 'D':{
+                    case 'E':{
                         System.out.println("Editing custom meal...\n");
                         fn.changeFood();
                         continue;
                     }
 
+                    case 'D':{
+                        System.out.println("Deleting custom meal...\n");
+                        fn.deleteFood();
+                        continue;
+                    }
                     case 'C':{
                         System.out.println("Finding food in desired calorie range...\n");
                         fn.findCalorieRange();
                         continue;
                     }
-
+                    case 'V':{
+                        System.out.println("Viewing all food...\n");
+                        fn.viewFoods();
+                        continue;
+                    }
                     case 'Q':{
                         System.out.println("Returning to Main Menu...\n");
                         break;
                     }
 
                     default:{
-                            System.out.println("Invalid choice entered, Please try a valid choice.(A, D, C, Q)");
+                            System.out.println("Invalid choice entered, Please try a valid choice.(A, D, C, V, Q)");
                             continue;
                         }
                 }

@@ -34,10 +34,13 @@ public class Functions {
                         Double.parseDouble(columns[5]),
                         Boolean.parseBoolean(columns[6])
                 ));
+                saveFoodsToCsv(); // Save the loaded foods to CSV
             }
+            
         } catch (IOException e) {
             System.out.println("Could not read FoodList.csv: " + e.getMessage());
         }
+        
 }
 
     private User currentUser() {
@@ -71,6 +74,21 @@ public class Functions {
         }
     }
 
+    public void deleteFood() {
+        System.out.print("Please enter food name to delete: ");
+        String name = sc.nextLine().toLowerCase().trim();
+
+        for (int i = 0; i < foods.size(); i++) {
+            if (foods.get(i).getName().toLowerCase().equals(name)) {
+                foods.remove(i);
+                saveFoodsToCsv(); // Save changes to CSV
+                System.out.println("Food deleted successfully.");
+                return;
+            }
+        }
+
+        System.out.println("Food not found.");
+    }
     public double feetToCM(double feet, double inches) {
         double totalInches = feet * 12 + inches;
         return totalInches * 2.54;
@@ -192,6 +210,7 @@ public class Functions {
         }else{
             foods.add(new Food(name, cal, pro, fat, carbs, price, true));
             saveFoodsToCsv(); // Save the new food to CSV
+            System.out.println("Custom food added successfully.\n");
         }
     }
 
