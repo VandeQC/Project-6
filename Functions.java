@@ -204,7 +204,7 @@ public class Functions {
         System.out.print("Price ($): ");
         double price = sc.nextDouble();
         sc.nextLine();
-        if (cal <= 0 || pro <= 0 || fat <= 0 || carbs <= 0 || price <= 0) {
+        if (cal <= 0 || pro < 0 || fat < 0 || carbs < 0 || price <= 0) {
             System.out.println("Invalid input. All values must be positive and above zero.");
             return;
         }else{
