@@ -313,10 +313,27 @@ public class Functions {
         sc.nextLine();
     }
 
-    public void calculateProtein() {
-        User u = currentUser();
-        if (u != null) System.out.println("Protein: " + String.format("%.1f", u.weightLbs * 0.8) + " g");
+    public void calculateMacros() {
+    User u = currentUser();
+    if (u == null) {
+        System.out.println("No active user found.");
+        return;
     }
+
+    double baseCalories = u.computeTDEE();
+    double proteinGrams = u.weightLbs * 0.8;
+    double fatGrams = (baseCalories * 0.25) / 9.0;
+    double carbGrams = Math.max(
+            0.0,
+            (baseCalories - (proteinGrams * 4.0) - (fatGrams * 9.0)) / 4.0
+    );
+
+    System.out.println("Protein: " + String.format("%.1f", proteinGrams) + " g");
+    System.out.println("Fat:     " + String.format("%.1f", fatGrams) + " g");
+    System.out.println("Carbs:   " + String.format("%.1f", carbGrams) + " g");
+    }
+
+    
 
     public void calculateBMR() {
         User u = currentUser();

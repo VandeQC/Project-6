@@ -229,7 +229,7 @@ public class Main{
                 char choiceC = ' ';
                 while (choiceC != 'Q'){
                     //System.out.println("Enter 'e' to calculate your exercise.");
-                    System.out.println("Enter 'p' to calculate your protein intake.");
+                    System.out.println("Enter 'p' to calculate your macros.");
                     System.out.println("Enter 'b' to calculate your BMR.");
                     System.out.println("Enter 't' to calculate your TDEE.");
                     System.out.println("Or enter 'q' to return to the Main Menu.");
@@ -244,8 +244,8 @@ public class Main{
                         // }
 
                         case'P':{
-                            System.out.println("Calculating Protein...\n");
-                            fn.calculateProtein();
+                            System.out.println("Calculating Macros...\n");
+                            fn.calculateMacros();
                             continue;
                         }
 
